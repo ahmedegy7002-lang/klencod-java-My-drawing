@@ -1,0 +1,5 @@
+{
+  "buildSystem": "native",
+  "language": "java",
+  "projectName": "my_drawing"
+}
